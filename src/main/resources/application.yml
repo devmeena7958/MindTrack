@@ -1,0 +1,169 @@
+#
+#spring:
+#  application:
+#    name: MindTrack
+#
+#  datasource:
+#    url: jdbc:postgresql://localhost:5432/MindMate
+#    username: postgres
+#    password: password
+#
+#  jpa:
+#    hibernate:
+#      ddl-auto: update
+#    show-sql: true
+#    properties:
+#      hibernate:
+#        format_sql: true
+#
+#  data:
+#    redis:
+#      host: localhost
+#      port: 1440
+#
+#  ai:
+#    openai:
+#      api-key: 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
+#      base-url: https://openrouter.ai/api
+#
+#      chat:
+#        options:
+#          model: openrouter/free
+#
+#      embedding:
+#        options:
+#          model: liquid/lfm-2.5-embedding-350m:free
+#
+#    vectorstore:
+#      pgvector:
+#        initialize-schema: true
+#        index-type: HNSW
+#        distance-type: COSINE_DISTANCE
+#        dimensions: 1024
+#
+#server:
+#  port: 8081
+#
+#jwt:
+#  secret: MindTrackSuperSecretKey123456
+#
+
+spring:
+  application:
+    name: MindTrack
+
+
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/MindMate
+    username: postgres
+    password: password
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: qwen3:1.7b
+
+      embedding:
+        options:
+          model: nomic-embed-text:latest
+
+  data:
+    redis:
+      host: localhost
+      port: 1440
+
+
+
+server:
+  port: 8082
+
+
+
+jwt:
+  secret: MindTrackSuperSecretKey2026JwtSecurityKey123456
+
+#spring:
+#  application:
+#    name: MindTrack
+#
+#  datasource:
+#    url: jdbc:postgresql://localhost:5432/MindMate
+#    username: postgres
+#    password: password
+#
+#  jpa:
+#    hibernate:
+#      ddl-auto: update
+#    show-sql: true
+#    properties:
+#      hibernate:
+#        format_sql: true
+#
+#
+#
+#  ai:
+#    openai:
+#      api-key: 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
+#      base-url: https://openrouter.ai/api
+#
+#      chat:
+#        options:
+#          model: openrouter/free
+#
+#      embedding:
+#        options:
+#          model: liquid/lfm-2.5-embedding-350m:free
+#
+#    vectorstore:
+#      pgvector:
+#        initialize-schema: true
+#        index-type: HNSW
+#        distance-type: COSINE_DISTANCE
+#        dimensions: 1024
+#
+#
+
+#  ai:
+#  ollama:
+#    base-url: http://localhost:11434
+#
+#    # Disable startup model pull/availability checks — prevents Netty Connection refused on boot
+#    init:
+#      pull-model-strategy: never
+#      chat:
+#        include: false
+#      embedding:
+#        include: false
+#
+#    chat:
+#      options:
+#        model: qwen3:1.7b
+#
+#    embedding:
+#      enabled: true
+#      base-url: http://localhost:11434
+#      options:
+#        model: nomic-embed-text:latest
+#
+#  data:
+#    redis:
+#      host: localhost
+#      port: 1440
+
+#server:
+#  port: 8081
+#
+#jwt:
+#  secret: MindTrackSuperSecretKey2026JwtSecurityKey123456
